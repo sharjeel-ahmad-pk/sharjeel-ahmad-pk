@@ -28,3 +28,6 @@ Welcome to my GitHub profile. I create videos, design graphics and build Arduino
 - WhatsApp / Call (Baloch Studio booking): 03006083321
 - Location: Isa Khel, Pakistan
 - Portfolio: https://sharjeel-ahmad-pk.github.io/
+
+## Certificate
+- **Urdu AI Master Class** — Certificate of Completion, Urdu Ai (WALI — Wang Lab of Innovation)
