@@ -32,3 +32,5 @@ Welcome to my GitHub profile. I create videos, design graphics and build Arduino
 - **Urdu AI Master Class** — Certificate of Completion, Urdu Ai (WALI — Wang Lab of Innovation)
 - **AI for Beginners** — HP LIFE online course, HP Foundation (24 November 2026)
 - **AI for Business Professionals** — HP LIFE online course, HP Foundation (25 November 2026)
+
+- LinkedIn: https://www.linkedin.com/in/sharjeel-ahmad-b593b7453
