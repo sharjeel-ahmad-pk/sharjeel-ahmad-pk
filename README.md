@@ -24,7 +24,7 @@ Welcome to my GitHub profile. I create videos, design graphics and build Arduino
 - **GTA 6 Content** — gaming tips and guides
 
 ## Contact
-- WhatsApp / Call: 03006083321
+- WhatsApp / Call: 03295032366
 - Location: Isa Khel, Pakistan
 - Portfolio: https://sharjeel-ahmad-pk.github.io/
 
